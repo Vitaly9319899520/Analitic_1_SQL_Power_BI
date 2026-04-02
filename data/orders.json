@@ -1,0 +1,5 @@
+[
+{"order_id": 1, "customer_id": 1, "amount": 100, "date": "2026-01-11"},
+{"order_id": 2, "customer_id": 1, "amount": 50, "date": "2026-02-10"},
+{"order_id": 3, "customer_id": 2, "amount": 70, "date": "2026-01-16"}
+]
